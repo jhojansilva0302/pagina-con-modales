@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Usuario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ 
+    <nav class="nav">
+        <h2 class="logo">Portal de Usuario</h2>
+    </nav>
+
+    <section class="info">
+        <h1>Registra tu usuario</h1>
+        <p>
+            Aquí puedes registrar tu información personal, guardarla, visualizarla 
+            o eliminarla cuando quieras. Es un sistema simple pero muy útil para 
+            practicar almacenamiento local.
+        </p>
+
+        <p>
+            Haz clic en el botón <strong>Registrarte</strong> para abrir el formulario.
+        </p>
+    </section>
+
+
+    
+    <section class="foto-section">
+        <div class="foto">
+    <img src="https://cdn-icons-png.flaticon.com/512/4874/4874892.png" alt="Imagen representativa">
+</div>
+    </section>
+
+    
+    <section class="modal hidden">
+        <h1 class="titulo">Registro de Usuario</h1>
+
+        <div class="contenedor">
+            <button class="btn-close">X</button>
+
+            <h2>Registro de Usuario</h2>
+
+            <label>Nombre:</label>
+            <input type="text" id="nombre" class="campo">
+            <p class="error" id="errorNombre"></p>
+
+            <label>Email:</label>
+            <input type="email" id="email" class="campo">
+            <p class="error" id="errorEmail"></p>
+
+            <label>Edad:</label>
+            <input type="number" id="edad" class="campo">
+            <p class="error" id="errorEdad"></p>
+
+            <div class="botones">
+                <button id="btnGuardar">Guardar</button>
+                <button id="btnVerDatos">Ver Datos</button>
+                <button id="btnLimpiar">Limpiar Formulario</button>
+                <button id="btnBorrarDatos">Borrar Datos</button>
+            </div>
+
+            <div id="resultado" class="resultado"></div>
+        </div>
+    </section>
+
+    <div class="overlay hidden"></div>
+
+
+    <button class="btn btn-open">REGISTRARTE</button>
+
+   
+    <footer class="footer">
+        <p>Portal de Usuario © 2025 — Jhojan Silva</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
